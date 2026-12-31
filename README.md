@@ -8,7 +8,7 @@ Replay the same synthetic swing four ways. A short disturbance during the downsw
 
 Swing Motion is a standalone Swift package, command-line replay and SwiftUI chart. I built it to illustrate a design decision from [Smarter Golf Swings](https://kwip.info/work/smarter-golf-swings/). Each measurement needs its own quality check.
 
-[Project notes](https://kwip.info/work/golf-feedback/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
+[Designing golf swing feedback for Apple Watch](https://kwip.info/work/golf-feedback/) · [Trevor Ewert on LinkedIn](https://www.linkedin.com/in/trevor-ewert/) · [MIT license](LICENSE)
 
 ## Run it
 
